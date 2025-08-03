@@ -1,0 +1,25 @@
+# Nixpacks configuration for Internet Business School
+# This file ensures optimal Next.js deployment on Coolify
+
+[phases.setup]
+# Use Node.js 18 LTS for compatibility
+nixPkgs = ["nodejs_18", "npm-9_x"]
+
+[phases.install]
+# Install dependencies with npm ci for faster, more reliable builds
+cmds = ["npm ci --legacy-peer-deps"]
+
+[phases.build]
+# Build the Next.js application
+cmds = ["npm run build"]
+
+[start]
+# Start the production server
+cmd = "npm start"
+
+[variables]
+# Ensure production environment
+NODE_ENV = "production"
+
+# Next.js telemetry opt-out
+NEXT_TELEMETRY_DISABLED = "1"

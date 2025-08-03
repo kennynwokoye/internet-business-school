@@ -1,0 +1,61 @@
+hivemind:
+
+  name: IBS Platform Builder
+
+  goal: Build complete course platform from documentation
+
+  
+
+  knowledge:
+
+    - requirements.md
+
+    - design.md  
+
+    - tasks.md
+
+    - brand-guide.md
+
+  
+
+  swarm:
+
+    - name: Architect
+
+      role: Design system architecture from requirements
+
+      
+
+    - name: DatabaseEngineer  
+
+      role: Create Supabase schema for courses/users/affiliates
+
+      
+
+    - name: BackendDev
+
+      role: Build Next.js APIs and integrations
+
+      
+
+    - name: FrontendDev
+
+      role: Create all dashboards and UI
+
+      
+
+    - name: PaymentExpert
+
+      role: Integrate Paystack with upsells/downsells
+
+      
+
+    - name: DevOps
+
+      role: Deploy everything to Coolify
+
+      
+
+  orchestration: autonomous
+
+  deployment: automatic

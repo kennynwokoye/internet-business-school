@@ -1,0 +1,21 @@
+project: IBS By VOV
+
+description: Build my entire course platform automatically
+
+docs:
+
+  - requirements.md
+
+  - design.md
+
+  - tasks.md
+
+deploy:
+
+  target: coolify
+
+  server: your-server-ip
+
+automate: everything
+
+start: now
