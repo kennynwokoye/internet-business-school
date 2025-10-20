@@ -1,0 +1,45 @@
+{
+  "name": "@ibs/frontend",
+  "version": "1.0.0",
+  "description": "Internet Business School - Frontend Application",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.2",
+    "@tanstack/react-query": "^4.32.0",
+    "axios": "^1.4.0",
+    "zustand": "^4.4.0",
+    "react-hook-form": "^7.45.4",
+    "zod": "^3.21.4",
+    "@hookform/resolvers": "^3.2.0",
+    "recharts": "^2.7.3",
+    "lucide-react": "^0.263.1",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^1.14.0",
+    "react-player": "^2.12.0",
+    "date-fns": "^2.30.0",
+    "react-hot-toast": "^2.4.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.18",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.7",
+    "tailwindcss": "^3.3.3",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.27",
+    "vitest": "^0.34.1",
+    "@vitest/ui": "^0.34.1",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/jest-dom": "^5.17.0",
+    "jsdom": "^22.1.0"
+  }
+}

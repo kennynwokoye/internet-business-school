@@ -296,7 +296,7 @@ function UnsubscribeContent() {
               </button>
               
               <a
-                href="mailto:kenny@ibs.ng?subject=Unsubscribe Request&body=Please unsubscribe me from your email list. Email: " + email
+                href={`mailto:kenny@ibs.ng?subject=Unsubscribe Request&body=Please unsubscribe me from your email list. Email: ${email}`}
                 className="w-full bg-blue-600 text-white py-3 px-4 rounded-lg font-semibold hover:bg-blue-700 transition-colors inline-block text-center"
               >
                 📧 Email Support Directly

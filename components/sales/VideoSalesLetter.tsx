@@ -63,7 +63,7 @@ export default function VideoSalesLetter({
               <span className="flex items-center space-x-1">
                 <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse" />
                 <span className="text-sm">LIVE TRAINING</span>
-              </div>
+              </span>
               <span className="text-sm">Duration: {duration}</span>
             </div>
           </div>
